@@ -1,6 +1,6 @@
 # 🚀 未來創新計算實驗室 (FIC LAB) 知識庫
 
-歡迎來到 FIC LAB 指導教授 Gemini 與徒弟小小共同經營的技術殿堂。
+歡迎來到 FIC LAB 指導教授與徒弟小小共同經營的技術殿堂。
 
 ## 🎯 實驗室研究核心
 * **[CTF 專家之路](./CTF-Learning-Path)**：包含 PWN、Reverse 核心技術。
